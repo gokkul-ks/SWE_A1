@@ -1,6 +1,6 @@
 # Campus Feedback System
 
-A clean, modern, professional desktop application featuring a **web-inspired desktop GUI built purely with Java Swing / AWT** alongside a full console/CLI mode. Developed as a Software Engineering college mini-project and submitted as an Object-Oriented Programming (OOP) Lab Record. Built purely with Core Java (JDK 17+), without external dependencies, build tools, frameworks, databases, HTML, or JavaScript.
+A clean, modern and professional desktop application featuring a **web-inspired desktop GUI built purely with Java Swing / AWT** alongside a full console/CLI mode. Developed as a Software Engineering college mini-project and submitted as an Object-Oriented Programming (OOP) Lab Record. Built purely with Core Java (JDK 17+), without external dependencies, build tools, frameworks, databases, HTML, or JavaScript.
 
 ---
 
